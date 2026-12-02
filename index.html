@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CBT ASAS Ganjil 2026/2027 - BIOLOGI | SMA IT Al Ishlah</title>
+  <title>CBT ASAS Ganjil 2026/2027 - BIOLOGI Kelas XI | SMA IT Al Ishlah</title>
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Google Fonts: Inter -->
@@ -130,7 +130,7 @@
       <div class="grid grid-cols-3 divide-x divide-slate-200 bg-slate-50 border-b border-slate-200 text-center py-3 px-2">
         <div>
           <p class="text-[11px] text-slate-500 uppercase font-semibold">Kelas / Fase</p>
-          <p class="text-xs sm:text-sm font-bold text-slate-800">Kelas X / Fase E</p>
+          <p class="text-xs sm:text-sm font-bold text-slate-800">Kelas XI / Fase F</p>
         </div>
         <div>
           <p class="text-[11px] text-slate-500 uppercase font-semibold">Alokasi Waktu</p>
@@ -196,7 +196,7 @@
               id="subjectSelect"
               class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm font-semibold text-slate-800 bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 transition appearance-none"
             >
-              <option value="BIOLOGI">BIOLOGI (Kelas X / Fase E)</option>
+              <option value="BIOLOGI">BIOLOGI (Kelas XI / Fase F)</option>
             </select>
             <svg class="w-5 h-5 text-slate-500 absolute right-3.5 top-3.5 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
@@ -492,13 +492,13 @@
     const GAS_URL = "https://script.google.com/macros/s/AKfycbx-BWYnap7kHoKUqYin_f-NrIpUVVXv5VClunaP3w-Y2JxDMBqSD69COPjGG114yyAR/exec";
 
     const EXAM_DURATION_SECONDS = 60 * 60; // 60 Menit = 3600 detik
-    const STORAGE_SESSION_KEY = "cbt_alishlah_asas_2026_session";
-    const STORAGE_SUBMITTED_KEY = "cbt_alishlah_asas_2026_submitted";
+    const STORAGE_SESSION_KEY = "cbt_alishlah_asas_xi_2026_session";
+    const STORAGE_SUBMITTED_KEY = "cbt_alishlah_asas_xi_2026_submitted";
 
     /**
      * =========================================================================
-     * BANK SOAL LENGKAP ASAS GANJIL 2026/2027 - BIOLOGI KELAS X / FASE E
-     * Sumber: Dokumen Resmi Soal Sumatif Biologi X - SMA Islam Terpadu Al Ishlah
+     * BANK SOAL LENGKAP ASAS GANJIL 2026/2027 - BIOLOGI KELAS XI / FASE F (SEL)
+     * Sumber: Dokumen Resmi Soal Sumatif Biologi XI - SMA Islam Terpadu Al Ishlah
      * Total: 25 Butir Soal (15 PG Tunggal, 5 PG Kompleks, 5 Benar/Salah)
      * =========================================================================
      */
@@ -507,168 +507,171 @@
       {
         id: 1,
         type: "single",
-        prompt: `Allah SWT berfirman dalam QS. Fatir ayat 27–28 bahwa Dia menciptakan buah-buahan yang beraneka macam jenis dan warnanya, serta manusia, binatang melata, dan hewan ternak yang bermacam-macam warnanya. Merenungkan keragaman ciptaan Allah SWT (<em>tafakur</em>) akan menumbuhkan rasa syukur. Dalam biologi, keragaman makhluk hidup tersebut disebut keanekaragaman hayati (biodiversitas), yaitu variasi organisme hidup pada tiga tingkatan, yaitu ....`,
+        prompt: `Dalam ajaran Islam, manusia diperintahkan merenungkan ayat-ayat kauniyah, termasuk keajaiban makhluk hidup yang tersusun atas satuan-satuan yang sangat kecil. Pada tahun 1665, seorang ilmuwan Inggris mengamati irisan tipis gabus menggunakan mikroskop sederhana dan melihat ruang-ruang kecil kosong yang menyerupai kamar kecil, yang kemudian ia sebut <em>cellula</em>. Ilmuwan tersebut dan objek yang diamatinya adalah ....`,
         options: [
-          { key: "A", text: "sel, jaringan, dan organ" },
-          { key: "B", text: "gen, spesies, dan ekosistem" },
-          { key: "C", text: "populasi, komunitas, dan biosfer" },
-          { key: "D", text: "individu, populasi, dan komunitas" },
-          { key: "E", text: "organ, sistem organ, dan organisme" }
-        ],
-        answer: "B"
-      },
-
-      // --- SOAL 2: Pilihan Ganda + Ilustrasi 4 Varietas Mangga ---
-      {
-        id: 2,
-        type: "single",
-        prompt: `Perhatikan empat varietas mangga (<em>Mangifera indica</em>) berikut: mangga gedong gincu (a), mangga apel (b), mangga gadung (c), dan mangga indramayu (d). Perbedaan bentuk, warna, dan rasa keempat mangga tersebut menunjukkan keanekaragaman hayati pada tingkat ....`,
-        mediaHtml: `
-          <div class="bg-white p-3 rounded-xl border border-slate-200 text-center">
-            <img
-              src="https://iili.io/oqk6YBe.jpg"
-              alt="Empat Varietas Mangga (Mangifera indica)"
-              class="max-h-64 w-auto mx-auto rounded-lg object-contain"
-              onerror="this.onerror=null; this.src='https://placehold.co/640x220/f8fafc/334155?text=Gambar+Varietas+Mangga+(a)+(b)+(c)+(d)';"
-            />
-          </div>
-        `,
-        options: [
-          { key: "A", text: "ekosistem, karena keempat mangga hidup pada lingkungan abiotik yang berbeda" },
-          { key: "B", text: "spesies, karena keempat mangga berasal dari spesies yang berbeda" },
-          { key: "C", text: "spesies, karena keempat mangga memiliki genus yang berbeda" },
-          { key: "D", text: "gen, karena variasi (varietas) terjadi dalam satu spesies dan sifatnya dikendalikan oleh gen" },
-          { key: "E", text: "ekosistem, karena keempat mangga merupakan ekosistem buatan" }
+          { key: "A", text: "Antonie van Leeuwenhoek – sel hidup alga Spirogyra sp." },
+          { key: "B", text: "Matthias Schleiden – sel tumbuhan hidup pada daun" },
+          { key: "C", text: "Robert Brown – inti sel pada tanaman anggrek" },
+          { key: "D", text: "Robert Hooke – dinding sel gabus yang sudah mati" },
+          { key: "E", text: "Rudolf Virchow – sel gabus yang sedang membelah" }
         ],
         answer: "D"
       },
 
-      // --- SOAL 3: Pilihan Ganda + Ilustrasi 4 Spesies Genus Panthera ---
+      // --- SOAL 2: Pilihan Ganda ---
+      {
+        id: 2,
+        type: "single",
+        prompt: `Dalam praktikum, sekelompok siswa ingin mengamati permukaan sebuah spesimen serta struktur ultra internal (organel) di dalam sel. Guru menjelaskan bahwa sebagian besar sel berukuran 1–100 μm sehingga pengamatannya memerlukan mikroskop. Pernyataan yang tepat mengenai jenis mikroskop yang digunakan adalah ....`,
+        options: [
+          { key: "A", text: "Mikroskop cahaya menggunakan berkas elektron sehingga dapat mengamati organel sel yang sangat kecil." },
+          { key: "B", text: "Mikroskop elektron transmisi (TEM) digunakan untuk mengkaji struktur ultra internal sel, sedangkan mikroskop elektron payar (SEM) digunakan untuk mengamati permukaan spesimen." },
+          { key: "C", text: "Mikroskop elektron memiliki panjang gelombang lebih panjang daripada mikroskop cahaya sehingga bayangan lebih jelas." },
+          { key: "D", text: "Mikroskop cahaya hanya dapat digunakan untuk mengamati sel yang sudah mati." },
+          { key: "E", text: "Mikroskop elektron payar (SEM) digunakan untuk mengkaji struktur ultra internal sel dengan cara berkas elektron menembus spesimen." }
+        ],
+        answer: "B"
+      },
+
+      // --- SOAL 3: Pilihan Ganda ---
       {
         id: 3,
         type: "single",
-        prompt: `Perhatikan empat hewan dari genus <em>Panthera</em> berikut: harimau (<em>Panthera tigris</em>) (a), singa (<em>Panthera leo</em>) (b), macan tutul (<em>Panthera pardus</em>) (c), dan jaguar (<em>Panthera onca</em>) (d). Keempat hewan tersebut memiliki ciri fisik yang hampir sama, tetapi berbeda spesies. Hal ini menunjukkan keanekaragaman hayati tingkat ....`,
-        mediaHtml: `
-          <div class="bg-white p-3 rounded-xl border border-slate-200 text-center">
-            <img
-              src="https://iili.io/oqkZn49.jpg"
-              alt="Empat Spesies Genus Panthera"
-              class="max-h-64 w-auto mx-auto rounded-lg object-contain"
-              onerror="this.onerror=null; this.src='https://placehold.co/640x220/f8fafc/334155?text=Gambar+Genus+Panthera+(a)+(b)+(c)+(d)';"
-            />
-          </div>
-        `,
+        prompt: `Seorang siswa mengamati sebuah bakteri dari kelompok Eubacteria dengan mikroskop elektron. Hasil pengamatan menunjukkan sel berukuran sekitar 0,5 μm, memiliki dinding sel, membran plasma, ribosom, dan DNA sirkuler yang terkonsentrasi pada nukleoid tanpa pembungkus membran. Kesimpulan yang tepat dari hasil pengamatan tersebut adalah ....`,
         options: [
-          { key: "A", text: "spesies, karena satu genus terdiri atas beberapa spesies yang berbeda" },
-          { key: "B", text: "gen, karena keempat hewan berasal dari satu spesies dengan varietas berbeda" },
-          { key: "C", text: "ekosistem, karena keempat hewan berinteraksi dengan lingkungan abiotik" },
-          { key: "D", text: "gen, karena keempat hewan dikendalikan oleh gen yang sama" },
-          { key: "E", text: "ekosistem, karena keempat hewan membentuk satu komunitas yang sama" }
-        ],
-        answer: "A"
-      },
-
-      // --- SOAL 4: Pilihan Ganda ---
-      {
-        id: 4,
-        type: "single",
-        prompt: `Seorang petani membandingkan hutan alami di dekat desanya dengan sawah yang ia olah. Perbandingan keanekaragaman hayati yang tepat adalah ....`,
-        options: [
-          { key: "A", text: "Hutan memiliki keanekaragaman spesies rendah dan genetik tinggi, sedangkan sawah memiliki keanekaragaman spesies tinggi dan genetik rendah" },
-          { key: "B", text: "Hutan dan sawah memiliki keanekaragaman spesies dan genetik yang sama" },
-          { key: "C", text: "Hutan (ekosistem alami) memiliki keanekaragaman spesies lebih tinggi tetapi genetik lebih rendah, sedangkan sawah (ekosistem buatan) memiliki keanekaragaman spesies lebih rendah tetapi genetik lebih tinggi" },
-          { key: "D", text: "Hutan dan sawah sama-sama memiliki keanekaragaman spesies tinggi tetapi genetik rendah" },
-          { key: "E", text: "Sawah memiliki keanekaragaman spesies dan genetik yang lebih tinggi daripada hutan" }
+          { key: "A", text: "sel eukariotik karena memiliki DNA dan ribosom" },
+          { key: "B", text: "sel prokariotik karena memiliki nukleus sebenarnya yang dibungkus membran inti" },
+          { key: "C", text: "sel prokariotik karena materi genetiknya tidak dibungkus membran inti dan terkonsentrasi pada nukleoid" },
+          { key: "D", text: "sel eukariotik karena ukurannya berkisar 0,1–1 μm" },
+          { key: "E", text: "sel prokariotik karena memiliki organel bermembran seperti mitokondria dan retikulum endoplasma" }
         ],
         answer: "C"
       },
 
-      // --- SOAL 5: Pilihan Ganda + Ilustrasi 3 Bioma ---
+      // --- SOAL 4: Pilihan Ganda + Tabel Komposisi Senyawa Kimiawi ---
+      {
+        id: 4,
+        type: "single",
+        prompt: `Perhatikan tabel komposisi senyawa kimiawi pada tubuh makhluk hidup (dalam % berat) berikut! Berdasarkan data pada tabel tersebut, kesimpulan yang tepat adalah ....`,
+        mediaHtml: `
+          <div class="overflow-x-auto bg-white rounded-xl border border-slate-200">
+            <table class="w-full text-xs sm:text-sm text-center border-collapse">
+              <thead>
+                <tr class="bg-emerald-700 text-white font-bold">
+                  <th class="p-2.5 text-left border-r border-emerald-600">Jenis</th>
+                  <th class="p-2.5 border-r border-emerald-600">Air</th>
+                  <th class="p-2.5 border-r border-emerald-600">Karbohidrat</th>
+                  <th class="p-2.5 border-r border-emerald-600">Protein</th>
+                  <th class="p-2.5 border-r border-emerald-600">Lemak</th>
+                  <th class="p-2.5">Mineral</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-700">
+                <tr class="hover:bg-slate-50"><td class="p-2.5 text-left font-semibold">Manusia</td><td>59</td><td>Sedikit</td><td>18</td><td>18</td><td>4</td></tr>
+                <tr class="hover:bg-slate-50"><td class="p-2.5 text-left font-semibold">Ayam</td><td>56</td><td>Sedikit</td><td>21</td><td>19</td><td>3</td></tr>
+                <tr class="hover:bg-slate-50"><td class="p-2.5 text-left font-semibold">Jagung</td><td>76</td><td>20</td><td>2</td><td>0,7</td><td>1,3</td></tr>
+                <tr class="hover:bg-slate-50"><td class="p-2.5 text-left font-semibold">Beras</td><td>12</td><td>80</td><td>7</td><td>0,3</td><td>0,4</td></tr>
+                <tr class="hover:bg-slate-50"><td class="p-2.5 text-left font-semibold">Bayam</td><td>93</td><td>3</td><td>2</td><td>0,3</td><td>1,5</td></tr>
+              </tbody>
+            </table>
+          </div>
+        `,
+        options: [
+          { key: "A", text: "Manusia dan ayam memiliki kandungan protein lebih tinggi daripada jagung, beras, dan bayam, sedangkan jagung dan beras memiliki kandungan karbohidrat yang lebih tinggi." },
+          { key: "B", text: "Bayam memiliki kandungan karbohidrat tertinggi karena kadar airnya paling besar." },
+          { key: "C", text: "Beras memiliki kandungan air terbesar sehingga paling banyak mengandung energi." },
+          { key: "D", text: "Kandungan lemak pada jagung lebih tinggi daripada kandungan lemak pada ayam." },
+          { key: "E", text: "Semua makhluk hidup pada tabel mengandung mineral lebih banyak daripada protein." }
+        ],
+        answer: "A"
+      },
+
+      // --- SOAL 5: Pilihan Ganda + Gambar Model Struktur Membran Plasma ---
       {
         id: 5,
         type: "single",
-        prompt: `Bumi memiliki beragam bioma sebagai tempat hidup makhluk hidup. Perhatikan gambar tiga bioma berikut! Pasangan gambar, nama bioma, dan cirinya yang tepat adalah ....`,
+        prompt: `Perhatikan gambar model struktur membran plasma berikut! Model ini menggambarkan lapisan molekul yang membatasi isi sel dengan lingkungan sekitarnya. Berdasarkan gambar dan konsep yang telah dipelajari, pernyataan yang tepat mengenai membran plasma adalah ....`,
         mediaHtml: `
           <div class="bg-white p-3 rounded-xl border border-slate-200 text-center">
             <img
-              src="https://iili.io/oqktQiN.jpg"
-              alt="Gambar I, II, dan III Bioma"
+              src="https://iili.io/oBJa0S1.jpg"
+              alt="Model Struktur Membran Plasma"
               class="max-h-64 w-auto mx-auto rounded-lg object-contain"
-              onerror="this.onerror=null; this.src='https://placehold.co/640x220/f8fafc/334155?text=Gambar+I,+Gambar+II,+dan+Gambar+III+Bioma';"
+              onerror="this.onerror=null; this.src='https://placehold.co/640x240/f8fafc/334155?text=Gambar+Model+Struktur+Membran+Plasma';"
             />
           </div>
         `,
         options: [
-          { key: "A", text: "Gambar I – sabana – curah hujan 90–150 cm/tahun dengan flora dominan rumput" },
-          { key: "B", text: "Gambar I – hutan hujan tropis – terdapat di daerah empat musim dengan curah hujan rendah" },
-          { key: "C", text: "Gambar II – tundra arktik – vegetasi lumut Sphagnum dan hewan caribou" },
-          { key: "D", text: "Gambar III – gurun – tumbuhan xerofit dan curah hujan kurang dari 25 cm/tahun" },
-          { key: "E", text: "Gambar II – gurun – suhu ekstrem (siang hari hingga 60°C dan malam hari hingga 0°C) dengan flora xerofit seperti kaktus dan kurma" }
+          { key: "A", text: "Model ini dikemukakan oleh Robert Hooke dan menyatakan bahwa membran tersusun atas satu lapis protein." },
+          { key: "B", text: "Model mozaik fluida dikemukakan Singer dan Nicolson (1972) dan menyatakan bahwa membran bersifat statis karena lipid dan protein tidak dapat bergerak." },
+          { key: "C", text: "Bagian kepala fosfolipid bersifat hidrofobik sehingga tersembunyi di bagian dalam membran." },
+          { key: "D", text: "Protein yang tertanam di antara bilayer fosfolipid disebut protein periferal." },
+          { key: "E", text: "Membran tersusun atas dua lapisan (bilayer) fosfolipid dan banyak jenis protein yang dapat bergerak seperti fluida sehingga disebut model mozaik fluida." }
         ],
         answer: "E"
       },
 
-      // --- SOAL 6: Pilihan Ganda + Ilustrasi Ekosistem Perairan ---
+      // --- SOAL 6: Pilihan Ganda + Gambar Mitokondria ---
       {
         id: 6,
         type: "single",
-        prompt: `Ekosistem perairan dihuni organisme dengan cara hidup yang berbeda-beda. Perhatikan gambar ekosistem perairan berikut! Pasangan nomor dan kelompok organisme yang tepat adalah ....`,
+        prompt: `Seorang atlet maraton memerlukan energi dalam jumlah besar sehingga sel-sel otot kakinya memiliki jumlah organel tertentu yang sangat banyak. Perhatikan gambar organel berikut! Berdasarkan gambar dan peran organel tersebut, pernyataan yang tepat adalah ....`,
         mediaHtml: `
           <div class="bg-white p-3 rounded-xl border border-slate-200 text-center">
             <img
-              src="https://iili.io/oqkm8f2.jpg"
-              alt="Skema Ekosistem Perairan Nomor 1, 2, dan 3"
+              src="https://iili.io/oBJlzhb.jpg"
+              alt="Struktur Organel Mitokondria"
               class="max-h-64 w-auto mx-auto rounded-lg object-contain"
-              onerror="this.onerror=null; this.src='https://placehold.co/640x220/f8fafc/334155?text=Gambar+Ekosistem+Perairan+(1)+(2)+(3)';"
+              onerror="this.onerror=null; this.src='https://placehold.co/640x240/f8fafc/334155?text=Gambar+Organel+Mitokondria';"
             />
           </div>
         `,
         options: [
-          { key: "A", text: "1 = nekton, 2 = plankton, 3 = bentos" },
-          { key: "B", text: "1 = plankton, 2 = nekton, 3 = bentos" },
-          { key: "C", text: "1 = bentos, 2 = nekton, 3 = plankton" },
-          { key: "D", text: "1 = plankton, 2 = bentos, 3 = nekton" },
-          { key: "E", text: "1 = neuston, 2 = plankton, 3 = nekton" }
+          { key: "A", text: "Lipatan membran luar organel berfungsi memperluas permukaan untuk proses fotosintesis." },
+          { key: "B", text: "Lipatan membran dalam (krista) memperluas permukaan sehingga meningkatkan produktivitas respirasi sel penghasil ATP, dan jumlah organel ini bergantung pada aktivitas sel." },
+          { key: "C", text: "Organel ini hanya diselubungi satu membran dan berisi enzim hidrolitik untuk pencernaan intrasel." },
+          { key: "D", text: "Organel ini hanya terdapat pada sel hewan karena berperan dalam sintesis protein sekretori." },
+          { key: "E", text: "Organel ini tidak memiliki DNA sehingga seluruh proteinnya disintesis oleh ribosom di sitosol." }
         ],
         answer: "B"
       },
 
-      // --- SOAL 7: Pilihan Ganda ---
+      // --- SOAL 7: Pilihan Ganda + Gambar Sel Tumbuhan ---
       {
         id: 7,
         type: "single",
-        prompt: `Luas daratan Indonesia hanya 1,3% dari daratan dunia, tetapi memiliki keanekaragaman spesies yang sangat tinggi. Burung maleo (<em>Macrocephalon maleo</em>) hanya ditemukan di Sulawesi dan tidak ditemukan di wilayah lain di dunia. Istilah yang tepat untuk burung tersebut dan julukan bagi Indonesia adalah ....`,
-        options: [
-          { key: "A", text: "spesies pendatang – negara agraris" },
-          { key: "B", text: "spesies kosmopolit – negara megabiodiversitas" },
-          { key: "C", text: "spesies endemik – negara maritim" },
-          { key: "D", text: "spesies endemik – negara megabiodiversitas" },
-          { key: "E", text: "spesies invasif – negara kepulauan" }
-        ],
-        answer: "D"
-      },
-
-      // --- SOAL 8: Pilihan Ganda + Ilustrasi 3 Fauna Indonesia ---
-      {
-        id: 8,
-        type: "single",
-        prompt: `Kawasan persebaran fauna Indonesia dipisahkan oleh garis Wallace, Weber, dan Lydekker. Perhatikan gambar tiga hewan berikut: gajah (<em>Elephas maximus</em>), komodo (<em>Varanus komodoensis</em>), dan walabi kecil (<em>Dorcopsulus vanheurni</em>)! Pasangan gambar dan kawasan persebarannya yang tepat adalah ....`,
+        prompt: `Allah SWT menciptakan tumbuhan sebagai sumber makanan bagi makhluk hidup lain. Seorang siswa mengamati ilustrasi sel berikut dan mencatat bahwa sel memiliki bentuk yang tetap dengan lapisan tebal di luar membran plasma, organel hijau berbentuk lensa, serta rongga besar berisi cairan. Berdasarkan gambar tersebut, kesimpulan yang tepat adalah ....`,
         mediaHtml: `
           <div class="bg-white p-3 rounded-xl border border-slate-200 text-center">
             <img
-              src="https://iili.io/oqv9aDu.jpg"
-              alt="Gambar I Gajah, Gambar II Komodo, Gambar III Walabi Kecil"
+              src="https://iili.io/oBJl1ja.jpg"
+              alt="Ilustrasi Struktur Sel Tumbuhan"
               class="max-h-64 w-auto mx-auto rounded-lg object-contain"
-              onerror="this.onerror=null; this.src='https://placehold.co/640x220/f8fafc/334155?text=Gambar+I,+II,+III+Fauna+Indonesia';"
+              onerror="this.onerror=null; this.src='https://placehold.co/640x240/f8fafc/334155?text=Gambar+Struktur+Sel+Tumbuhan';"
             />
           </div>
         `,
         options: [
-          { key: "A", text: "Gambar I – kawasan peralihan; Gambar II – kawasan barat; Gambar III – kawasan timur" },
-          { key: "B", text: "Gambar I – kawasan timur; Gambar II – kawasan peralihan; Gambar III – kawasan barat" },
-          { key: "C", text: "Gambar I – kawasan barat; Gambar II – kawasan peralihan; Gambar III – kawasan timur" },
-          { key: "D", text: "Gambar I – kawasan barat; Gambar II – kawasan timur; Gambar III – kawasan peralihan" },
-          { key: "E", text: "Gambar I – kawasan peralihan; Gambar II – kawasan timur; Gambar III – kawasan barat" }
+          { key: "A", text: "Sel prokariotik hewan karena tidak memiliki membran inti" },
+          { key: "B", text: "Sel eukariotik hewan yang berperan sebagai konsumen" },
+          { key: "C", text: "Sel prokariotik tumbuhan karena memiliki dinding sel dan DNA pada nukleoid" },
+          { key: "D", text: "Sel eukariotik tumbuhan yang memiliki dinding sel, plastida, dan vakuola besar serta berperan sebagai produsen" },
+          { key: "E", text: "Sel eukariotik hewan yang berperan sebagai produsen karena memiliki plastida" }
+        ],
+        answer: "D"
+      },
+
+      // --- SOAL 8: Pilihan Ganda ---
+      {
+        id: 8,
+        type: "single",
+        prompt: `Pada proses metamorfosis kecebong menjadi katak, ekor kecebong lambat laun memendek hingga akhirnya hilang. Organel yang berperan dalam peristiwa tersebut beserta proses yang terjadi adalah ....`,
+        options: [
+          { key: "A", text: "Peroksisom – memecah asam lemak menjadi molekul kecil" },
+          { key: "B", text: "Badan Golgi – membentuk vesikula sekretori" },
+          { key: "C", text: "Lisosom – autolisis, yaitu perusakan sel sendiri dengan membebaskan isi lisosom" },
+          { key: "D", text: "Vakuola kontraktil – memompa kelebihan air keluar sel" },
+          { key: "E", text: "Ribosom – menyintesis protein penyusun ekor" }
         ],
         answer: "C"
       },
@@ -677,113 +680,133 @@
       {
         id: 9,
         type: "single",
-        prompt: `Bagi masyarakat Papua dan Maluku, sagu (<em>Metroxylon sagu</em>) merupakan makanan pokok. Flora Indonesia termasuk flora kawasan Malesiana yang terbagi menjadi flora dataran Sunda, dataran Sahul, dan kawasan Wallacea. Pasangan flora dan kawasan penyebarannya yang tepat adalah ....`,
+        prompt: `Sel kelenjar pankreas menghasilkan enzim pencernaan yang akan dikeluarkan dari sel. Jalur yang dilalui produk tersebut berdasarkan mekanisme sistem endomembran yang tepat adalah ....`,
         options: [
-          { key: "A", text: "Dipterocarpaceae – dataran Sunda; sagu – dataran Sahul; leda (Eucalyptus deglupta) – Wallacea" },
-          { key: "B", text: "Sagu – dataran Sunda; Dipterocarpaceae – dataran Sahul; leda – Wallacea" },
-          { key: "C", text: "Nepenthaceae – dataran Sahul; Myristicaceae – dataran Sunda; leda – Wallacea" },
-          { key: "D", text: "Leda – dataran Sunda; sagu – Wallacea; Dipterocarpaceae – dataran Sahul" },
-          { key: "E", text: "Dipterocarpaceae – Wallacea; sagu – dataran Sunda; Myristicaceae – dataran Sahul" }
+          { key: "A", text: "RE kasar → vesikula transpor → badan Golgi → vesikula sekretori → membran plasma" },
+          { key: "B", text: "Badan Golgi → RE kasar → lisosom → membran plasma" },
+          { key: "C", text: "Nukleus → mitokondria → badan Golgi → membran plasma" },
+          { key: "D", text: "RE halus → lisosom → vakuola → nukleus" },
+          { key: "E", text: "Ribosom bebas → badan Golgi → RE → vesikula → membran plasma" }
         ],
         answer: "A"
       },
 
-      // --- SOAL 10: Pilihan Ganda ---
+      // --- SOAL 10: Pilihan Ganda + Gambar Osmosis Sel Darah Merah ---
       {
         id: 10,
         type: "single",
-        prompt: `Rasulullah SAW bersabda bahwa setiap penyakit ada obatnya (HR. Muslim). Allah SWT juga menyebut madu yang keluar dari perut lebah sebagai minuman yang di dalamnya terdapat obat bagi manusia (QS. An-Nahl: 69). Berobat adalah bentuk ikhtiar, dan Indonesia menyediakan banyak bahan obat dari tumbuhan dan hewan. Pasangan organisme dan manfaatnya sebagai sumber obat yang tepat adalah ....`,
+        prompt: `Seorang siswa merendam sel darah merah (eritrosit) ke dalam tiga larutan berbeda: larutan isotonik, hipertonik, dan hipotonik. Hasil pengamatan ditunjukkan pada gambar berikut! Pasangan gambar, jenis larutan, dan peristiwa yang tepat adalah ....`,
+        mediaHtml: `
+          <div class="bg-white p-3 rounded-xl border border-slate-200 text-center">
+            <img
+              src="https://iili.io/oBJlbMx.jpg"
+              alt="Osmosis pada Sel Darah Merah Gambar I, II, III"
+              class="max-h-64 w-auto mx-auto rounded-lg object-contain"
+              onerror="this.onerror=null; this.src='https://placehold.co/640x240/f8fafc/334155?text=Gambar+I,+II,+III+Osmosis+Eritrosit';"
+            />
+          </div>
+        `,
         options: [
-          { key: "A", text: "Mengkudu (Morinda citrifolia) – obat malaria" },
-          { key: "B", text: "Kina (Cinchona sp.) – menurunkan tekanan darah tinggi" },
-          { key: "C", text: "Buah merah (Pandanus conoideus) – bahan pembuat pakaian" },
-          { key: "D", text: "Madu lebah – bahan pembuat atap rumah" },
-          { key: "E", text: "Buah merah (Pandanus conoideus) – obat kanker (tumor), kolesterol tinggi, dan diabetes" }
+          { key: "A", text: "Gambar I – larutan hipertonik – krenasi" },
+          { key: "B", text: "Gambar I – larutan hipotonik – hemolisis" },
+          { key: "C", text: "Gambar II – larutan hipotonik – hemolisis" },
+          { key: "D", text: "Gambar III – larutan hipertonik – krenasi" },
+          { key: "E", text: "Gambar II – larutan hipertonik – krenasi" }
         ],
         answer: "E"
       },
 
-      // --- SOAL 11: Pilihan Ganda ---
+      // --- SOAL 11: Pilihan Ganda + Gambar Osmosis Sel Tumbuhan ---
       {
         id: 11,
         type: "single",
-        prompt: `Allah SWT menjadikan manusia sebagai khalifah di bumi (QS. Al-Baqarah: 30), yang berarti manusia memikul amanah menjaga ciptaan-Nya. Sebagai wujud amanah itu, seorang petani muslim menyimpan benih padi Rojolele karena sifat pulen dan rasa enaknya selalu diwariskan dari generasi ke generasi. Sumber daya genetik yang mewariskan sifat tersebut disebut ... yang bermanfaat untuk ....`,
+        prompt: `Irisan epidermis daun <em>Rhoeo discolor</em> direndam dalam larutan gula berkonsentrasi tinggi, kemudian diamati dengan mikroskop cahaya. Perhatikan ilustrasi arah pergerakan air (H<sub>2</sub>O) pada tiga kondisi sel tumbuhan berikut! Kondisi sel yang sesuai dengan hasil pengamatan tersebut dan penjelasannya adalah ....`,
+        mediaHtml: `
+          <div class="bg-white p-3 rounded-xl border border-slate-200 text-center">
+            <img
+              src="https://iili.io/oBJ0Xob.jpg"
+              alt="Osmosis pada Sel Tumbuhan Gambar I, II, III"
+              class="max-h-64 w-auto mx-auto rounded-lg object-contain"
+              onerror="this.onerror=null; this.src='https://placehold.co/640x240/f8fafc/334155?text=Gambar+I,+II,+III+Osmosis+Sel+Tumbuhan';"
+            />
+          </div>
+        `,
         options: [
-          { key: "A", text: "plasma nutfah – menyeragamkan semua tanaman agar ditanam secara monokultur" },
-          { key: "B", text: "plasma nutfah – merakit varietas unggul, misalnya yang tahan penyakit atau berproduktivitas tinggi" },
-          { key: "C", text: "biosfer – tempat hidup seluruh makhluk di bumi" },
-          { key: "D", text: "habitat – tempat hidup alami suatu spesies" },
-          { key: "E", text: "kultivar – mengganti seluruh spesies liar dengan spesies budidaya" }
+          { key: "A", text: "Gambar I – turgid – air masuk ke sel sehingga sel membengkak karena larutan hipertonik" },
+          { key: "B", text: "Gambar I – plasmolisis – air keluar dari sel karena larutan hipotonik" },
+          { key: "C", text: "Gambar III – plasmolisis – air keluar dari sel sehingga membran plasma tertarik menjauhi dinding sel karena larutan hipertonik" },
+          { key: "D", text: "Gambar II – krenasi – sel mengerut karena larutan isotonik" },
+          { key: "E", text: "Gambar III – turgid – air masuk ke sel karena larutan hipotonik" }
         ],
-        answer: "B"
+        answer: "C"
       },
 
       // --- SOAL 12: Pilihan Ganda ---
       {
         id: 12,
         type: "single",
-        prompt: `Allah SWT berfirman bahwa telah tampak kerusakan di darat dan di laut akibat perbuatan tangan manusia, agar manusia merasakan sebagian dari akibatnya dan kembali ke jalan yang benar (QS. Ar-Rum: 41). Salah satu contohnya terjadi di Danau Ayamaru, Papua Barat. Ikan mas (<em>Cyprinus carpio</em>) yang dimasukkan ke danau tersebut memangsa ikan pelangi (<em>Melanotaenia ayamaruensis</em>), spesies endemik danau itu, sehingga ikan pelangi terancam punah. Penyebab hilangnya keanekaragaman hayati pada kasus tersebut adalah ....`,
+        prompt: `Glukosa masuk ke dalam sel melalui protein transpor spesifik pada membran tanpa memerlukan ATP dan bergerak dari konsentrasi tinggi ke rendah. Pada sel saraf, ion Na⁺ dikeluarkan dan ion K⁺ dimasukkan melawan gradien konsentrasi dengan menggunakan energi ATP. Mekanisme transpor yang tepat untuk glukosa dan ion Na⁺/K⁺ secara berturut-turut adalah ....`,
         options: [
-          { key: "A", text: "hilangnya habitat" },
-          { key: "B", text: "pencemaran air" },
-          { key: "C", text: "adanya spesies pendatang (invasif)" },
-          { key: "D", text: "perubahan iklim" },
-          { key: "E", text: "eksploitasi berlebihan" }
+          { key: "A", text: "difusi sederhana dan osmosis" },
+          { key: "B", text: "difusi dipermudah dan pompa ion" },
+          { key: "C", text: "pompa ion dan difusi dipermudah" },
+          { key: "D", text: "endositosis dan kotranspor" },
+          { key: "E", text: "osmosis dan difusi" }
         ],
-        answer: "C"
+        answer: "B"
       },
 
       // --- SOAL 13: Pilihan Ganda ---
       {
         id: 13,
         type: "single",
-        prompt: `Allah SWT berfirman, "Janganlah kamu berbuat kerusakan di bumi setelah (Allah) memperbaikinya" (QS. Al-A'raf: 56). Dalam tradisi Islam dikenal <em>hima</em>, yaitu kawasan yang dilindungi untuk menjaga kelestarian alam. Prinsip yang sama diterapkan pada konservasi modern. Pemerintah menetapkan sebuah cagar alam untuk melindungi populasi maleo di habitat aslinya, sedangkan kebun raya dan taman safari memelihara berbagai spesies di luar habitat aslinya. Jenis konservasi tersebut secara berturut-turut adalah ....`,
+        prompt: `Sel-sel pankreas menghasilkan hormon insulin. Vesikula berisi insulin dari badan Golgi dipindahkan oleh sitoskeleton menuju membran plasma, kemudian vesikula bergabung dengan membran dan menumpahkan isinya ke luar sel. Peristiwa tersebut merupakan ....`,
         options: [
-          { key: "A", text: "ex situ dan in situ" },
-          { key: "B", text: "ex situ dan ex situ" },
-          { key: "C", text: "in situ dan in situ" },
-          { key: "D", text: "in situ dan ex situ" },
-          { key: "E", text: "konservasi alami dan konservasi buatan" }
+          { key: "A", text: "fagositosis, yaitu sel menelan partikel dengan pseudopodia" },
+          { key: "B", text: "pinositosis, yaitu fluida ekstraseluler masuk ke lipatan membran" },
+          { key: "C", text: "endositosis diperantarai reseptor, yaitu fluida terikat reseptor spesifik" },
+          { key: "D", text: "eksositosis, yaitu transpor aktif makromolekul keluar sel melalui vesikula" },
+          { key: "E", text: "difusi dipermudah, yaitu molekul melewati saluran protein tanpa energi" }
         ],
         answer: "D"
       },
 
-      // --- SOAL 14: Pilihan Ganda + Ilustrasi 4 Bentuk Bakteri ---
+      // --- SOAL 14: Pilihan Ganda + Gambar Fase Mitosis ---
       {
         id: 14,
         type: "single",
-        prompt: `Bakteri adalah makhluk hidup bersel satu yang berukuran mikroskopis, tetapi berperan besar bagi kehidupan. Berdasarkan bentuknya, bakteri dibedakan menjadi bentuk bulat (kokus), batang (basil), spiral (spiril), dan koma (vibrio). Perhatikan skema bentuk bakteri berikut! Pasangan gambar, bentuk bakteri, dan contoh spesiesnya yang tepat adalah ....`,
+        prompt: `Seorang siswa mengamati ilustrasi pembelahan sel somatik seperti gambar berikut! Fase mitosis yang ditunjukkan pada gambar beserta cirinya adalah ....`,
         mediaHtml: `
           <div class="bg-white p-3 rounded-xl border border-slate-200 text-center">
             <img
-              src="https://iili.io/oqv9sxs.jpg"
-              alt="Skema Bentuk Bakteri Gambar I, II, III, IV"
+              src="https://iili.io/oBJ1wIn.jpg"
+              alt="Ilustrasi Fase Pembelahan Mitosis"
               class="max-h-64 w-auto mx-auto rounded-lg object-contain"
-              onerror="this.onerror=null; this.src='https://placehold.co/640x220/f8fafc/334155?text=Skema+Bentuk+Bakteri+Gambar+I-IV';"
+              onerror="this.onerror=null; this.src='https://placehold.co/640x240/f8fafc/334155?text=Gambar+Fase+Pembelahan+Mitosis';"
             />
           </div>
         `,
         options: [
-          { key: "A", text: "Gambar I – kokus – Bacillus anthracis" },
-          { key: "B", text: "Gambar II – basil – Vibrio cholerae" },
-          { key: "C", text: "Gambar III – spiril – Staphylococcus aureus" },
-          { key: "D", text: "Gambar IV – vibrio (koma) – Vibrio cholerae" },
-          { key: "E", text: "Gambar I – basil – Streptococcus pneumoniae" }
+          { key: "A", text: "Anafase – pasangan sentromer berpisah sehingga kromatid bergerak ke kutub berlawanan saat mikrotubula kinetokor memendek" },
+          { key: "B", text: "Metafase – kromosom berjajar pada bidang ekuatorial dan kinetokor melekat pada mikrotubula dari kutub berlawanan" },
+          { key: "C", text: "Telofase – terbentuk nukleolus dan membran inti pada kedua kutub sel" },
+          { key: "D", text: "Profase – benang kromatin menggulung menjadi kromosom dan nukleus menghilang" },
+          { key: "E", text: "Prometafase – membran inti terfragmentasi sehingga mikrotubula berinteraksi dengan kromosom" }
         ],
-        answer: "D"
+        answer: "A"
       },
 
-      // --- SOAL 15: Pilihan Ganda (Formatting Binomial Nomenklatur sesuai dokumen) ---
+      // --- SOAL 15: Pilihan Ganda ---
       {
         id: 15,
         type: "single",
-        prompt: `Pada tahun 1735, Carolus Linnaeus memperkenalkan sistem pemberian nama ilmiah yang disebut binomial nomenklatur. Padi memiliki nama ilmiah genus <em>Oryza</em>, spesies <em>sativa</em>, dengan deskriptor L. (Linnaeus). Penulisan nama ilmiah padi yang tepat menurut kaidah binomial nomenklatur adalah ....`,
+        prompt: `Sebuah sel hati sedang dalam tahap persiapan untuk membelah. Pada tahap ini terjadi sintesis dan replikasi DNA sehingga materi genetik sel menjadi dua kali lipat. Sub-fase interfase yang dialami sel tersebut beserta durasinya yang tepat adalah ....`,
         options: [
-          { key: "A", html: "<em>oryza sativa</em> L." },
-          { key: "B", html: "<em>Oryza Sativa</em> L." },
-          { key: "C", html: "<em>Oryza sativa</em> L." },
-          { key: "D", html: "Oryza sativa <em>L.</em>" },
-          { key: "E", html: "ORYZA SATIVA L." }
+          { key: "A", text: "Fase G1 – sel bertumbuh menjadi lebih besar – 6–12 jam" },
+          { key: "B", text: "Fase G2 – terbentuk organel sehingga sel siap membelah – 3–4 jam" },
+          { key: "C", text: "Fase S – sintesis dan replikasi DNA – 6–8 jam" },
+          { key: "D", text: "Profase – kromatin menggulung menjadi kromosom – 1 jam" },
+          { key: "E", text: "Fase G1 – replikasi DNA – 6–12 jam" }
         ],
         answer: "C"
       },
@@ -792,13 +815,13 @@
       {
         id: 16,
         type: "multiple",
-        prompt: `Keanekaragaman hayati terdiri atas tiga tingkat, yaitu gen, spesies, dan ekosistem. Manakah pernyataan yang tepat mengenai tingkat keanekaragaman hayati? <strong>(Pilih lebih dari satu jawaban yang benar)</strong>`,
+        prompt: `Membran plasma berperan penting dalam menjaga kehidupan sel karena mengatur keluar masuknya zat. Manakah pernyataan yang tepat mengenai membran plasma? <strong>(Pilih lebih dari satu jawaban yang benar)</strong>`,
         options: [
-          { key: "A", text: "Keanekaragaman gen adalah variasi gen dalam satu spesies, misalnya varietas mangga gedong gincu dan mangga apel." },
-          { key: "B", text: "Perbedaan harimau (Panthera tigris) dan singa (Panthera leo) merupakan contoh keanekaragaman spesies." },
-          { key: "C", text: "Ekosistem buatan memiliki keanekaragaman spesies yang lebih tinggi daripada ekosistem alami." },
-          { key: "D", text: "Ekosistem buatan seperti sawah dan kebun memiliki keanekaragaman genetik yang lebih tinggi daripada ekosistem alami." },
-          { key: "E", text: "Ekspresi gen suatu organisme sama sekali tidak dipengaruhi oleh kondisi lingkungan." }
+          { key: "A", text: "Membran plasma bersifat semipermeabel sehingga hanya dapat dilewati ion, molekul, dan senyawa tertentu." },
+          { key: "B", text: "Kepala fosfat fosfolipid bersifat hidrofilik dan berada di permukaan membran, sedangkan ekor asam lemak bersifat hidrofobik dan berada di dalam membran." },
+          { key: "C", text: "Protein periferal tertanam kuat di antara bilayer fosfolipid dan memiliki bagian hidrofobik." },
+          { key: "D", text: "Oligosakarida yang terikat pada protein disebut glikoprotein dan dapat menjadi penanda, misalnya golongan darah." },
+          { key: "E", text: "Komposisi lipid dan protein pada sisi dalam dan sisi luar membran bersifat simetris." }
         ],
         answer: ["A", "B", "D"]
       },
@@ -807,73 +830,73 @@
       {
         id: 17,
         type: "multiple",
-        prompt: `Setiap bioma memiliki ciri khas yang sesuai dengan kondisi lingkungannya, seperti curah hujan, suhu, flora, dan fauna. Manakah pernyataan yang tepat mengenai ciri bioma? <strong>(Pilih lebih dari satu jawaban yang benar)</strong>`,
+        prompt: `Hati berperan menetralisir racun, termasuk alkohol, serta menyintesis banyak protein. Sel-sel hati memiliki organel dengan jumlah dan jenis yang sesuai dengan aktivitasnya. Manakah analisis yang tepat mengenai organel pada sel hati? <strong>(Pilih lebih dari satu jawaban yang benar)</strong>`,
         options: [
-          { key: "A", text: "Hutan hujan tropis terdapat di wilayah khatulistiwa dengan curah hujan sangat tinggi dan suhu 21–30°C." },
-          { key: "B", text: "Padang rumput memiliki curah hujan 25–50 cm/tahun dengan fauna berupa serangga, hewan pengerat, reptil, burung, dan Mammalia." },
-          { key: "C", text: "Gurun memiliki curah hujan kurang dari 25 cm/tahun dengan flora berupa tumbuhan xerofit, kurma, dan semak belukar." },
-          { key: "D", text: "Taiga terdapat di daerah empat musim dengan tumbuhan dominan elm, beech, oak, dan maple." },
-          { key: "E", text: "Tundra alpin terdapat di kutub utara dan sekitarnya dengan vegetasi lumut Sphagnum." }
+          { key: "A", text: "Peroksisom menetralisir racun alkohol dan senyawa berbahaya lain." },
+          { key: "B", text: "Retikulum endoplasma halus berperan menetralisir racun dan metabolisme karbohidrat." },
+          { key: "C", text: "Ribosom berjumlah sangat banyak karena laju sintesis protein pada sel hati tinggi." },
+          { key: "D", text: "Lisosom menghasilkan ATP melalui proses respirasi sel." },
+          { key: "E", text: "Mitokondria berjumlah banyak karena jumlah mitokondria bergantung pada aktivitas sel." }
         ],
-        answer: ["A", "B", "C"]
+        answer: ["A", "B", "C", "E"]
       },
 
       // --- SOAL 18: Pilihan Ganda Kompleks ---
       {
         id: 18,
         type: "multiple",
-        prompt: `Kebutuhan pangan, sandang, dan papan manusia sebagian besar dipenuhi dari keanekaragaman hayati. Manakah pernyataan yang tepat mengenai pemanfaatan keanekaragaman hayati? <strong>(Pilih lebih dari satu jawaban yang benar)</strong>`,
+        prompt: `Sitoskeleton merupakan kerangka sel yang kuat dan lentur berupa jalinan serabut di seluruh sitoplasma. Manakah pernyataan yang tepat mengenai komponen sitoskeleton? <strong>(Pilih lebih dari satu jawaban yang benar)</strong>`,
         options: [
-          { key: "A", text: "Buah merah dimanfaatkan sebagai obat kanker (tumor), kolesterol tinggi, dan diabetes." },
-          { key: "B", text: "Mengkudu (pace) dimanfaatkan kulitnya sebagai obat malaria." },
-          { key: "C", text: "Kulit kina dimanfaatkan sebagai obat malaria." },
-          { key: "D", text: "Labu air dimanfaatkan Suku Dani sebagai bahan atap rumah." },
-          { key: "E", text: "Kapas, rami, dan sisal dimanfaatkan seratnya untuk dipintal menjadi kain." }
+          { key: "A", text: "Mikrotubula tersusun dari protein tubulin dan berperan dalam pemisahan kromosom saat pembelahan sel." },
+          { key: "B", text: "Mikrofilamen tersusun dari aktin dan berperan membentuk alur pembelahan sel serta inti mikrovili." },
+          { key: "C", text: "Filamen intermediet tersusun dari aktin dan berdiameter 7 nm." },
+          { key: "D", text: "Filamen intermediet tersusun dari keratin dan membentuk lamina nukleus." },
+          { key: "E", text: "Sitoskeleton bersifat permanen sehingga tidak dapat dibongkar dan dirakit kembali." }
         ],
-        answer: ["A", "C", "E"]
+        answer: ["A", "B", "D"]
       },
 
       // --- SOAL 19: Pilihan Ganda Kompleks ---
       {
         id: 19,
         type: "multiple",
-        prompt: `Allah SWT melarang manusia berlebih-lebihan (QS. Al-A'raf: 31). Sikap berlebihan dalam memanfaatkan alam menjadi salah satu penyebab hilangnya keanekaragaman hayati. Manakah analisis yang tepat mengenai penyebab menghilangnya keanekaragaman hayati? <strong>(Pilih lebih dari satu jawaban yang benar)</strong>`,
+        prompt: `Transpor zat melalui membran plasma dibedakan menjadi transpor pasif dan transpor aktif berdasarkan penggunaan energi. Manakah contoh peristiwa yang termasuk transpor aktif? <strong>(Pilih lebih dari satu jawaban yang benar)</strong>`,
         options: [
-          { key: "A", text: "Pembukaan hutan untuk permukiman, pertanian, dan industri menyebabkan hilangnya habitat." },
-          { key: "B", text: "Nitrogen oksida dan sulfur oksida dari kendaraan bermotor dapat membentuk hujan asam yang merusak ekosistem." },
-          { key: "C", text: "Penggunaan CFC yang berlebihan menyebabkan efek rumah kaca dan naiknya permukaan air laut." },
-          { key: "D", text: "Penanaman satu jenis tanaman (monokultur) seperti teh, karet, dan kopi dapat menurunkan keanekaragaman hayati tingkat spesies." },
-          { key: "E", text: "Spesies pendatang selalu meningkatkan keanekaragaman hayati karena menambah jumlah spesies lokal." }
+          { key: "A", text: "Pertukaran ion Na⁺ dan K⁺ oleh pompa ion menggunakan ATP" },
+          { key: "B", text: "Pergerakan molekul air melalui selaput selektif permeabel dari larutan konsentrasi rendah ke tinggi" },
+          { key: "C", text: "Pompa H⁺ yang menggerakkan transpor sukrosa pada sel tumbuhan" },
+          { key: "D", text: "Masuknya asam amino melalui protein transpor menuruni gradien konsentrasi" },
+          { key: "E", text: "Pengeluaran insulin oleh sel pankreas melalui vesikula" }
         ],
-        answer: ["A", "B", "D"]
+        answer: ["A", "C", "E"]
       },
 
       // --- SOAL 20: Pilihan Ganda Kompleks ---
       {
         id: 20,
         type: "multiple",
-        prompt: `Allah SWT berfirman bahwa orang-orang berakal merenungkan penciptaan langit dan bumi sambil berkata, "Ya Tuhan kami, tidaklah Engkau ciptakan semua ini dengan sia-sia" (QS. Ali 'Imran: 191). Termasuk di antaranya bakteri, yang banyak berperan menguntungkan bagi manusia dan lingkungan. Manakah analisis yang tepat mengenai peranan bakteri yang menguntungkan? <strong>(Pilih lebih dari satu jawaban yang benar)</strong>`,
+        prompt: `Pembelahan sel tidak langsung terdiri atas mitosis pada sel somatik dan meiosis pada sel gamet. Manakah analisis yang tepat mengenai pembelahan sel tidak langsung? <strong>(Pilih lebih dari satu jawaban yang benar)</strong>`,
         options: [
-          { key: "A", text: "Rhizobium sp. bersimbiosis dengan akar tumbuhan polong-polongan dan memfiksasi nitrogen bebas dari udara." },
-          { key: "B", text: "Lactobacillus digunakan dalam pembuatan yoghurt karena mengubah laktosa susu menjadi asam laktat." },
-          { key: "C", text: "Salmonella typhi digunakan dalam pembuatan nata de coco." },
-          { key: "D", text: "Escherichia coli di dalam usus besar manusia membantu pembentukan vitamin K." },
-          { key: "E", text: "Bacillus anthracis dimanfaatkan untuk menghasilkan tempe dan tape." }
+          { key: "A", text: "Pada profase, benang kromatin menggulung dan menebal menjadi kromosom, nukleus menghilang, dan terbentuk gelendong mitotik." },
+          { key: "B", text: "Pada metafase, kromosom berjajar di bidang ekuatorial dan kinetokor melekat pada mikrotubula dari kutub berlawanan." },
+          { key: "C", text: "Pada anafase, mikrotubula kinetokor memanjang sehingga kromatid tertarik menuju kutub yang sama." },
+          { key: "D", text: "Pada telofase, membran inti dan nukleolus menghilang serta kromosom memadat." },
+          { key: "E", text: "Meiosis menghasilkan 4 sel anakan dengan jumlah kromosom setengah dari sel induk, sedangkan mitosis menghasilkan dua sel anak diploid (2n)." }
         ],
-        answer: ["A", "B", "D"]
+        answer: ["A", "B", "E"]
       },
 
       // --- SOAL 21: Benar Salah ---
       {
         id: 21,
         type: "truefalse",
-        prompt: `Bumi memiliki beragam ekosistem, mulai dari ekosistem perairan hingga ekosistem darat. Tentukan <strong>Benar</strong> atau <strong>Salah</strong> pernyataan berikut!`,
+        prompt: `Perkembangan pengetahuan tentang sel melibatkan banyak ilmuwan yang saling melengkapi temuan satu sama lain, mulai dari pengamatan sederhana hingga rumusan teori sel. Tentukan <strong>Benar</strong> atau <strong>Salah</strong> pernyataan berikut mengenai penemuan sel dan teori sel!`,
         statements: [
-          { key: "A", text: "Nekton adalah organisme perairan yang hidup menempel di dasar perairan.", answer: "Salah" },
-          { key: "B", text: "Bentos adalah organisme yang hidup di dasar perairan, misalnya bintang laut.", answer: "Benar" },
-          { key: "C", text: "Ekosistem darat yang meliputi area yang sangat luas disebut bioma.", answer: "Benar" },
-          { key: "D", text: "Hutan gugur terdapat di daerah dengan dua musim dan curah hujan kurang dari 25 cm/tahun.", answer: "Salah" },
-          { key: "E", text: "Pada musim dingin, sebagian hewan di hutan gugur melakukan hibernasi atau migrasi ke daerah yang lebih hangat.", answer: "Benar" }
+          { key: "A", text: "Robert Hooke menjadi orang pertama yang mengamati sel hidup alga Spirogyra sp. dengan mikroskop.", answer: "Salah" },
+          { key: "B", text: "Rudolf Virchow menyatakan bahwa sel berasal dari sel sebelumnya (omnis cellula e cellula).", answer: "Benar" },
+          { key: "C", text: "Robert Brown menemukan inti sel pada sel hewan dan menyatakan bahwa inti tidak memiliki arti penting bagi sel.", answer: "Salah" },
+          { key: "D", text: "Sel merupakan unit hereditas yang dapat mewariskan sifat genetik dari satu generasi ke generasi berikutnya.", answer: "Benar" },
+          { key: "E", text: "Schleiden dan Schwann (1838) menyatakan bahwa sel merupakan unit dasar kehidupan dan setiap makhluk hidup tersusun atas sel.", answer: "Benar" }
         ]
       },
 
@@ -881,27 +904,47 @@
       {
         id: 22,
         type: "truefalse",
-        prompt: `Indonesia dikenal sebagai negara dengan kekayaan hayati yang sangat tinggi. Tentukan <strong>Benar</strong> atau <strong>Salah</strong> pernyataan berikut mengenai keanekaragaman hayati Indonesia!`,
+        prompt: `Seorang peneliti membandingkan sel bakteri (diameter sekitar 0,1–1 μm) dengan sel tumbuhan (diameter sekitar 10–100 μm) menggunakan beberapa jenis mikroskop. Tentukan <strong>Benar</strong> atau <strong>Salah</strong> pernyataan berikut!`,
         statements: [
-          { key: "A", text: "Indonesia hanya memiliki 1,3% dari total luas daratan dunia, tetapi memiliki keanekaragaman spesies yang tinggi.", answer: "Benar" },
-          { key: "B", text: "Spesies endemik terbanyak di Indonesia terdapat di Jawa dan Bali.", answer: "Salah" },
-          { key: "C", text: "Garis Wallace terletak di antara Kalimantan dan Sulawesi serta antara Bali dan Lombok.", answer: "Benar" },
-          { key: "D", text: "Kawasan peralihan dibatasi oleh garis Lydekker di sebelah barat dan garis Weber di sebelah timur.", answer: "Salah" },
-          { key: "E", text: "Burung jalak bali (Leucopsar rothschildi) dan maleo (Macrocephalon maleo) merupakan contoh hewan endemik Indonesia.", answer: "Benar" }
+          { key: "A", text: "Mikroskop cahaya digunakan untuk mengkaji spesimen sel yang masih hidup.", answer: "Benar" },
+          { key: "B", text: "Mikroskop elektron menggunakan berkas elektron dengan panjang gelombang yang lebih panjang daripada mikroskop cahaya.", answer: "Salah" },
+          { key: "C", text: "Mikroskop elektron payar (SEM) digunakan untuk mengkaji struktur ultra internal sel.", answer: "Salah" },
+          { key: "D", text: "Mikroskop elektron payar (SEM) digunakan untuk mengamati permukaan spesimen.", answer: "Benar" },
+          { key: "E", text: "Sel eukariotik umumnya berukuran lebih besar daripada sel prokariotik.", answer: "Benar" }
         ]
       },
 
-      // --- SOAL 23: Benar Salah ---
+      // --- SOAL 23: Benar Salah + Tabel Komposisi Unsur ---
       {
         id: 23,
         type: "truefalse",
-        prompt: `Perbedaan kondisi alam di Indonesia menyebabkan flora dan fauna tersebar secara berbeda di setiap kawasan. Tentukan <strong>Benar</strong> atau <strong>Salah</strong> pernyataan berikut!`,
+        prompt: `Perhatikan tabel komposisi unsur penyusun tubuh makhluk hidup (dalam % berat) berikut! Berdasarkan tabel dan konsep makromolekul, tentukan <strong>Benar</strong> atau <strong>Salah</strong> pernyataan berikut!`,
+        mediaHtml: `
+          <div class="overflow-x-auto bg-white rounded-xl border border-slate-200 max-w-md mx-auto">
+            <table class="w-full text-xs sm:text-sm text-center border-collapse">
+              <thead>
+                <tr class="bg-emerald-700 text-white font-bold">
+                  <th class="p-2 text-left border-r border-emerald-600">Unsur</th>
+                  <th class="p-2 border-r border-emerald-600">Jumlah (%)</th>
+                  <th class="p-2 text-left border-r border-emerald-600">Unsur</th>
+                  <th class="p-2">Jumlah (%)</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-700">
+                <tr class="hover:bg-slate-50"><td class="p-2 text-left font-semibold">Oksigen</td><td>65</td><td class="p-2 text-left font-semibold">Kalsium</td><td>1,5</td></tr>
+                <tr class="hover:bg-slate-50"><td class="p-2 text-left font-semibold">Karbon</td><td>18</td><td class="p-2 text-left font-semibold">Kalium</td><td>0,35</td></tr>
+                <tr class="hover:bg-slate-50"><td class="p-2 text-left font-semibold">Hidrogen</td><td>10</td><td class="p-2 text-left font-semibold">Seng</td><td>0,003</td></tr>
+                <tr class="hover:bg-slate-50"><td class="p-2 text-left font-semibold">Nitrogen</td><td>3</td><td class="p-2 text-left font-semibold">Tembaga</td><td>0,001</td></tr>
+              </tbody>
+            </table>
+          </div>
+        `,
         statements: [
-          { key: "A", text: "Tumbuhan dari Famili Dipterocarpaceae termasuk flora dataran Sunda.", answer: "Benar" },
-          { key: "B", text: "Leda (Eucalyptus deglupta) yang berbatang warna-warni termasuk flora kawasan Wallacea.", answer: "Benar" },
-          { key: "C", text: "Komodo (Varanus komodoensis) merupakan fauna khas kawasan Indonesia bagian timur.", answer: "Salah" },
-          { key: "D", text: "Kuskus beruang dan maleo termasuk fauna kawasan peralihan.", answer: "Benar" },
-          { key: "E", text: "Harimau dan gajah merupakan fauna khas kawasan peralihan.", answer: "Salah" }
+          { key: "A", text: "Oksigen merupakan unsur dengan persentase terbesar penyusun tubuh makhluk hidup.", answer: "Benar" },
+          { key: "B", text: "Persentase karbon lebih kecil daripada persentase hidrogen.", answer: "Salah" },
+          { key: "C", text: "Sel hidup memiliki empat makromolekul, yaitu karbohidrat, lipid, protein, dan asam nukleat.", answer: "Benar" },
+          { key: "D", text: "Monomer dihubungkan menjadi polimer melalui reaksi hidrolisis.", answer: "Salah" },
+          { key: "E", text: "Persentase nitrogen lebih besar daripada persentase kalium.", answer: "Benar" }
         ]
       },
 
@@ -909,13 +952,13 @@
       {
         id: 24,
         type: "truefalse",
-        prompt: `Rasulullah SAW bersabda, "Jika kiamat terjadi sementara di tangan salah seorang di antara kalian ada bibit pohon, maka tanamlah" (HR. Ahmad). Hadis ini menunjukkan pentingnya menanam dan melestarikan alam hingga akhir hayat. Tentukan <strong>Benar</strong> atau <strong>Salah</strong> pernyataan berikut mengenai ancaman dan pelestarian keanekaragaman hayati!`,
+        prompt: `Sistem endomembran adalah berbagai jenis membran organel yang dihubungkan melalui sambungan fisik secara langsung atau melalui transfer segmen membran berupa vesikula. Tentukan <strong>Benar</strong> atau <strong>Salah</strong> pernyataan berikut mengenai sistem endomembran!`,
         statements: [
-          { key: "A", text: "Menurut daftar merah IUCN, penyebab terbesar hilangnya keanekaragaman hayati adalah spesies pendatang.", answer: "Salah" },
-          { key: "B", text: "Eksploitasi berlebihan tanpa diimbangi usaha pengembangbiakan dapat menyebabkan kepunahan spesies tertentu.", answer: "Benar" },
-          { key: "C", text: "Kebun raya dan kebun binatang merupakan contoh konservasi in situ.", answer: "Salah" },
-          { key: "D", text: "Konservasi in situ dilakukan di habitat asli, misalnya melalui cagar alam, taman nasional, dan suaka margasatwa.", answer: "Benar" },
-          { key: "E", text: "Melestarikan keanekaragaman hayati sejalan dengan tugas manusia sebagai khalifah di bumi, yaitu menjaga dan tidak merusak alam.", answer: "Benar" }
+          { key: "A", text: "Selubung nukleus bersinggungan dengan retikulum endoplasma kasar dan halus.", answer: "Benar" },
+          { key: "B", text: "Vesikula transpor bergerak dari badan Golgi menuju retikulum endoplasma kasar.", answer: "Salah" },
+          { key: "C", text: "Lisosom dibuat di badan Golgi dan kemudian ditransfer ke retikulum endoplasma kasar.", answer: "Salah" },
+          { key: "D", text: "Vesikula yang dihasilkan RE dapat bergabung dengan membran plasma untuk memperluasnya dan mensekresikan protein ke luar sel.", answer: "Benar" },
+          { key: "E", text: "Mitokondria termasuk sistem endomembran karena dihubungkan dengan RE melalui vesikula.", answer: "Salah" }
         ]
       },
 
@@ -923,13 +966,13 @@
       {
         id: 25,
         type: "truefalse",
-        prompt: `Rasulullah SAW bersabda bahwa bersuci (kebersihan) adalah separuh dari iman (HR. Muslim). Menjaga kebersihan diri dan lingkungan penting untuk mencegah penyakit akibat bakteri patogen, di samping bakteri juga berperan sebagai pengurai di alam. Tentukan <strong>Benar</strong> atau <strong>Salah</strong> pernyataan berikut mengenai peranan bakteri!`,
+        prompt: `Sel darah merah (sel hewan) dan sel epidermis daun (sel tumbuhan) direndam dalam larutan dengan konsentrasi yang berbeda-beda. Tentukan <strong>Benar</strong> atau <strong>Salah</strong> pernyataan berikut mengenai peristiwa osmosis yang terjadi!`,
         statements: [
-          { key: "A", text: "Mycobacterium tuberculosis merupakan bakteri penyebab penyakit tuberkulosis (TBC).", answer: "Benar" },
-          { key: "B", text: "Vibrio cholerae merupakan bakteri penyebab penyakit tifus.", answer: "Salah" },
-          { key: "C", text: "Salmonella typhi merupakan bakteri penyebab demam tifoid.", answer: "Benar" },
-          { key: "D", text: "Bakteri pengurai (dekomposer) berperan menguraikan sisa organisme sehingga unsur hara dikembalikan ke tanah.", answer: "Benar" },
-          { key: "E", text: "Archaebacteria hanya dapat hidup pada lingkungan yang bersuhu dan berkadar garam normal, tidak pada lingkungan ekstrem.", answer: "Salah" }
+          { key: "A", text: "Osmosis adalah bergeraknya molekul pelarut (air) dari larutan berkonsentrasi zat terlarut rendah ke tinggi melalui selaput selektif permeabel.", answer: "Benar" },
+          { key: "B", text: "Sel darah merah yang direndam dalam larutan hipotonik akan mengalami hemolisis.", answer: "Benar" },
+          { key: "C", text: "Sel tumbuhan yang direndam dalam larutan hipotonik menjadi turgid dan tidak pecah karena adanya dinding sel.", answer: "Benar" },
+          { key: "D", text: "Sel tumbuhan yang direndam dalam larutan hipertonik akan mengalami krenasi.", answer: "Salah" },
+          { key: "E", text: "Pada larutan isotonik, air keluar dari sel lebih banyak daripada air yang masuk.", answer: "Salah" }
         ]
       }
     ];
@@ -940,26 +983,13 @@
      * =========================================================================
      */
     let studentList = [
-      "Ahmad Hafiz Khairy Rizqiandra",
-      "Alif Satria Prayoga",
-      "Almairah Zivanna Sadat",
-      "Anaya Kalila Az-Zahra Mohune",
-      "Anugrah Rilan Pratama Inaku",
-      "Azharani Nur Ramadhani",
-      "Azzam Wildanum Mukhalladun",
-      "Mawaddah Alamri",
-      "Mirza Aiman Rahim",
-      "Mohamad Syathir Alzaqi Lahati",
-      "Muh Fatnun Syamil Musa",
-      "Muh Kaysan Ali Rahman",
-      "Nadhif Asraf Iqbal",
-      "Queenzha Olii",
-      "Rif'Ah Karimah Badja",
-      "Shofiyyah N.B Mahadjani",
-      "Siti Masrurah Usman",
-      "Zhofirah Agniyah K. Daud",
-      "Zistri Af Idaini"
-    ]; // Daftar lengkap 19 peserta didik Kelas X / Fase E (cadangan & sinkronisasi GAS)
+      "Fathiyyah Naailah Abdullah",
+      "Lutfiah Nur Magfirah Pakaya",
+      "Nida' Husniah R. Ma'Ruf",
+      "Nurul Istiqomah R. Ali",
+      "Shofiyyah Sholihah Adam",
+      "Zuhairah Diniyyah Atifa"
+    ]; // Daftar lengkap peserta didik Kelas XI / Fase F
 
     let subjectList = ["BIOLOGI"];
     let submittedRecordsFromServer = [];
@@ -1120,7 +1150,7 @@
       subjects.forEach(subj => {
         const opt = document.createElement("option");
         opt.value = subj;
-        opt.textContent = subj === "BIOLOGI" ? "BIOLOGI (Kelas X / Fase E)" : subj;
+        opt.textContent = subj === "BIOLOGI" ? "BIOLOGI (Kelas XI / Fase F)" : subj;
         select.appendChild(opt);
       });
       // Pilih BIOLOGI sebagai default jika ada
@@ -1152,7 +1182,7 @@
         btn.className = "w-full text-left px-4 py-2.5 text-sm font-medium text-slate-700 hover:bg-emerald-50 hover:text-emerald-800 transition flex items-center justify-between";
         btn.innerHTML = `
           <span>${name}</span>
-          <span class="text-[11px] text-slate-400">Kelas X</span>
+          <span class="text-[11px] text-slate-400">Kelas XI</span>
         `;
         btn.onclick = () => {
           document.getElementById("studentSearchInput").value = name;
